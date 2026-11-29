@@ -1,0 +1,860 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		159F3FB730B532AB00AA5640 /* ToDoListApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F3FB630B532AB00AA5640 /* ToDoListApp.swift */; };
+		159F3FB930B532AB00AA5640 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F3FB830B532AB00AA5640 /* ContentView.swift */; };
+		159F3FBB30B532AE00AA5640 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 159F3FBA30B532AE00AA5640 /* Assets.xcassets */; };
+		159F3FBE30B532AE00AA5640 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 159F3FBD30B532AE00AA5640 /* Preview Assets.xcassets */; };
+		159F3FC830B532AE00AA5640 /* ToDoListAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F3FC730B532AE00AA5640 /* ToDoListAppTests.swift */; };
+		159F3FD230B532AE00AA5640 /* ToDoListAppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F3FD130B532AE00AA5640 /* ToDoListAppUITests.swift */; };
+		159F3FD430B532AE00AA5640 /* ToDoListAppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F3FD330B532AE00AA5640 /* ToDoListAppUITestsLaunchTests.swift */; };
+		159F3FEF30B53CC900AA5640 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F3FEE30B53CC900AA5640 /* LoginView.swift */; };
+		159F3FF130B53CD700AA5640 /* RegisterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F3FF030B53CD700AA5640 /* RegisterView.swift */; };
+		159F3FF430B53CED00AA5640 /* CustomTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F3FF330B53CED00AA5640 /* CustomTextField.swift */; };
+		159F3FF630B543CB00AA5640 /* EmailValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F3FF530B543CB00AA5640 /* EmailValidator.swift */; };
+		159F3FF830B5442F00AA5640 /* PasswordValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F3FF730B5442F00AA5640 /* PasswordValidator.swift */; };
+		159F3FFA30B548CC00AA5640 /* Todo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F3FF930B548CC00AA5640 /* Todo.swift */; };
+		159F3FFF30B548F100AA5640 /* TodoRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F3FFE30B548F100AA5640 /* TodoRowView.swift */; };
+		159F400330B7E4CA00AA5640 /* TodoViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F400230B7E4CA00AA5640 /* TodoViewModel.swift */; };
+		159F400530B7F8C600AA5640 /* EditTodoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F400430B7F8C600AA5640 /* EditTodoView.swift */; };
+		159F400A30B82CD000AA5640 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 159F400930B82CD000AA5640 /* FirebaseAuth */; };
+		159F400C30B82D3500AA5640 /* UserModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F400B30B82D3500AA5640 /* UserModel.swift */; };
+		159F400E30B82D5E00AA5640 /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F400D30B82D5E00AA5640 /* AuthViewModel.swift */; };
+		159F401130B82D7E00AA5640 /* AuthRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F401030B82D7E00AA5640 /* AuthRepository.swift */; };
+		159F401330B82D9200AA5640 /* FirebaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F401230B82D9200AA5640 /* FirebaseService.swift */; };
+		159F401930B99CD800AA5640 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 159F401830B99CD800AA5640 /* GoogleService-Info.plist */; };
+		159F401B30B9A27700AA5640 /* TodoModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F401A30B9A27600AA5640 /* TodoModel.swift */; };
+		159F401D30B9A30200AA5640 /* FirestoreService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F401C30B9A30200AA5640 /* FirestoreService.swift */; };
+		159F402030B9A39500AA5640 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 159F401F30B9A39500AA5640 /* FirebaseFirestore */; };
+		159F402230B9BDAC00AA5640 /* TodoRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F402130B9BDAC00AA5640 /* TodoRepository.swift */; };
+		159F402430BA9CF200AA5640 /* TodoFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F402330BA9CF200AA5640 /* TodoFilter.swift */; };
+		159F402630BA9E5B00AA5640 /* TodoSort.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F402530BA9E5B00AA5640 /* TodoSort.swift */; };
+		159F402830BAB06E00AA5640 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F402730BAB06E00AA5640 /* ProfileView.swift */; };
+		159F402A30BAB4C400AA5640 /* EditProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F402930BAB4C400AA5640 /* EditProfileView.swift */; };
+		159F402C30BBCAC700AA5640 /* TodoEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F402B30BBCAC700AA5640 /* TodoEditorSheet.swift */; };
+		159F402E30BBCE8000AA5640 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F402D30BBCE8000AA5640 /* HomeView.swift */; };
+		159F403030BC049D00AA5640 /* DeadlineSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F402F30BC049D00AA5640 /* DeadlineSummaryView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		159F3FC430B532AE00AA5640 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 159F3FAB30B532AB00AA5640 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 159F3FB230B532AB00AA5640;
+			remoteInfo = ToDoListApp;
+		};
+		159F3FCE30B532AE00AA5640 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 159F3FAB30B532AB00AA5640 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 159F3FB230B532AB00AA5640;
+			remoteInfo = ToDoListApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		159F3FB330B532AB00AA5640 /* ToDoListApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ToDoListApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		159F3FB630B532AB00AA5640 /* ToDoListApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToDoListApp.swift; sourceTree = "<group>"; };
+		159F3FB830B532AB00AA5640 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		159F3FBA30B532AE00AA5640 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		159F3FBD30B532AE00AA5640 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		159F3FC330B532AE00AA5640 /* ToDoListAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ToDoListAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		159F3FC730B532AE00AA5640 /* ToDoListAppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToDoListAppTests.swift; sourceTree = "<group>"; };
+		159F3FCD30B532AE00AA5640 /* ToDoListAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ToDoListAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		159F3FD130B532AE00AA5640 /* ToDoListAppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToDoListAppUITests.swift; sourceTree = "<group>"; };
+		159F3FD330B532AE00AA5640 /* ToDoListAppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToDoListAppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		159F3FEE30B53CC900AA5640 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		159F3FF030B53CD700AA5640 /* RegisterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterView.swift; sourceTree = "<group>"; };
+		159F3FF330B53CED00AA5640 /* CustomTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomTextField.swift; sourceTree = "<group>"; };
+		159F3FF530B543CB00AA5640 /* EmailValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailValidator.swift; sourceTree = "<group>"; };
+		159F3FF730B5442F00AA5640 /* PasswordValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasswordValidator.swift; sourceTree = "<group>"; };
+		159F3FF930B548CC00AA5640 /* Todo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Todo.swift; sourceTree = "<group>"; };
+		159F3FFE30B548F100AA5640 /* TodoRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoRowView.swift; sourceTree = "<group>"; };
+		159F400230B7E4CA00AA5640 /* TodoViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoViewModel.swift; sourceTree = "<group>"; };
+		159F400430B7F8C600AA5640 /* EditTodoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditTodoView.swift; sourceTree = "<group>"; };
+		159F400B30B82D3500AA5640 /* UserModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserModel.swift; sourceTree = "<group>"; };
+		159F400D30B82D5E00AA5640 /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		159F401030B82D7E00AA5640 /* AuthRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthRepository.swift; sourceTree = "<group>"; };
+		159F401230B82D9200AA5640 /* FirebaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseService.swift; sourceTree = "<group>"; };
+		159F401830B99CD800AA5640 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = "GoogleService-Info.plist"; path = "../../../../Downloads/GoogleService-Info.plist"; sourceTree = "<group>"; };
+		159F401A30B9A27600AA5640 /* TodoModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoModel.swift; sourceTree = "<group>"; };
+		159F401C30B9A30200AA5640 /* FirestoreService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirestoreService.swift; sourceTree = "<group>"; };
+		159F402130B9BDAC00AA5640 /* TodoRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoRepository.swift; sourceTree = "<group>"; };
+		159F402330BA9CF200AA5640 /* TodoFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoFilter.swift; sourceTree = "<group>"; };
+		159F402530BA9E5B00AA5640 /* TodoSort.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoSort.swift; sourceTree = "<group>"; };
+		159F402730BAB06E00AA5640 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		159F402930BAB4C400AA5640 /* EditProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProfileView.swift; sourceTree = "<group>"; };
+		159F402B30BBCAC700AA5640 /* TodoEditorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoEditorSheet.swift; sourceTree = "<group>"; };
+		159F402D30BBCE8000AA5640 /* HomeView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = HomeView.swift; path = ../../../../../../Downloads/HomeView.swift; sourceTree = "<group>"; };
+		159F402F30BC049D00AA5640 /* DeadlineSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeadlineSummaryView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		159F3FB030B532AB00AA5640 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				159F400A30B82CD000AA5640 /* FirebaseAuth in Frameworks */,
+				159F402030B9A39500AA5640 /* FirebaseFirestore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		159F3FC030B532AE00AA5640 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		159F3FCA30B532AE00AA5640 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		159F3FAA30B532AB00AA5640 = {
+			isa = PBXGroup;
+			children = (
+				159F402F30BC049D00AA5640 /* DeadlineSummaryView.swift */,
+				159F402B30BBCAC700AA5640 /* TodoEditorSheet.swift */,
+				159F402130B9BDAC00AA5640 /* TodoRepository.swift */,
+				159F401830B99CD800AA5640 /* GoogleService-Info.plist */,
+				159F3FED30B53A8200AA5640 /* Resources */,
+				159F3FEA30B53A6900AA5640 /* Core */,
+				159F3FE930B53A6500AA5640 /* Services */,
+				159F3FE830B53A5B00AA5640 /* Repositories */,
+				159F3FE730B53A5500AA5640 /* ViewModels */,
+				159F3FE230B53A3400AA5640 /* Views */,
+				159F3FE130B53A2D00AA5640 /* Models */,
+				159F3FE030B539FD00AA5640 /* App */,
+				159F3FB530B532AB00AA5640 /* ToDoListApp */,
+				159F3FC630B532AE00AA5640 /* ToDoListAppTests */,
+				159F3FD030B532AE00AA5640 /* ToDoListAppUITests */,
+				159F3FB430B532AB00AA5640 /* Products */,
+				159F401E30B9A39500AA5640 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		159F3FB430B532AB00AA5640 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				159F3FB330B532AB00AA5640 /* ToDoListApp.app */,
+				159F3FC330B532AE00AA5640 /* ToDoListAppTests.xctest */,
+				159F3FCD30B532AE00AA5640 /* ToDoListAppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		159F3FB530B532AB00AA5640 /* ToDoListApp */ = {
+			isa = PBXGroup;
+			children = (
+				159F3FB830B532AB00AA5640 /* ContentView.swift */,
+				159F3FB630B532AB00AA5640 /* ToDoListApp.swift */,
+				159F3FBA30B532AE00AA5640 /* Assets.xcassets */,
+				159F3FBC30B532AE00AA5640 /* Preview Content */,
+			);
+			path = ToDoListApp;
+			sourceTree = "<group>";
+		};
+		159F3FBC30B532AE00AA5640 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				159F3FBD30B532AE00AA5640 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		159F3FC630B532AE00AA5640 /* ToDoListAppTests */ = {
+			isa = PBXGroup;
+			children = (
+				159F3FC730B532AE00AA5640 /* ToDoListAppTests.swift */,
+			);
+			path = ToDoListAppTests;
+			sourceTree = "<group>";
+		};
+		159F3FD030B532AE00AA5640 /* ToDoListAppUITests */ = {
+			isa = PBXGroup;
+			children = (
+				159F3FD130B532AE00AA5640 /* ToDoListAppUITests.swift */,
+				159F3FD330B532AE00AA5640 /* ToDoListAppUITestsLaunchTests.swift */,
+			);
+			path = ToDoListAppUITests;
+			sourceTree = "<group>";
+		};
+		159F3FE030B539FD00AA5640 /* App */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		159F3FE130B53A2D00AA5640 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				159F3FF930B548CC00AA5640 /* Todo.swift */,
+				159F400B30B82D3500AA5640 /* UserModel.swift */,
+				159F401A30B9A27600AA5640 /* TodoModel.swift */,
+				159F402330BA9CF200AA5640 /* TodoFilter.swift */,
+				159F402530BA9E5B00AA5640 /* TodoSort.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		159F3FE230B53A3400AA5640 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				159F3FE630B53A4B00AA5640 /* Profile */,
+				159F3FE530B53A4700AA5640 /* Todo */,
+				159F3FE430B53A4300AA5640 /* Home */,
+				159F3FE330B53A3A00AA5640 /* Authentication */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		159F3FE330B53A3A00AA5640 /* Authentication */ = {
+			isa = PBXGroup;
+			children = (
+				159F3FF230B53CDC00AA5640 /* Components */,
+				159F3FEE30B53CC900AA5640 /* LoginView.swift */,
+				159F3FF030B53CD700AA5640 /* RegisterView.swift */,
+			);
+			path = Authentication;
+			sourceTree = "<group>";
+		};
+		159F3FE430B53A4300AA5640 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				159F402D30BBCE8000AA5640 /* HomeView.swift */,
+				159F3FFD30B548E000AA5640 /* Components */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		159F3FE530B53A4700AA5640 /* Todo */ = {
+			isa = PBXGroup;
+			children = (
+				159F400430B7F8C600AA5640 /* EditTodoView.swift */,
+			);
+			path = Todo;
+			sourceTree = "<group>";
+		};
+		159F3FE630B53A4B00AA5640 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				159F402730BAB06E00AA5640 /* ProfileView.swift */,
+				159F402930BAB4C400AA5640 /* EditProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		159F3FE730B53A5500AA5640 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				159F400230B7E4CA00AA5640 /* TodoViewModel.swift */,
+				159F400D30B82D5E00AA5640 /* AuthViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		159F3FE830B53A5B00AA5640 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				159F401030B82D7E00AA5640 /* AuthRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		159F3FE930B53A6500AA5640 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				159F401230B82D9200AA5640 /* FirebaseService.swift */,
+				159F401C30B9A30200AA5640 /* FirestoreService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		159F3FEA30B53A6900AA5640 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				159F3FEC30B53A7B00AA5640 /* Extensions */,
+				159F3FEB30B53A7000AA5640 /* Firebase */,
+				159F3FF530B543CB00AA5640 /* EmailValidator.swift */,
+				159F3FF730B5442F00AA5640 /* PasswordValidator.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		159F3FEB30B53A7000AA5640 /* Firebase */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Firebase;
+			sourceTree = "<group>";
+		};
+		159F3FEC30B53A7B00AA5640 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		159F3FED30B53A8200AA5640 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		159F3FF230B53CDC00AA5640 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				159F3FF330B53CED00AA5640 /* CustomTextField.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		159F3FFD30B548E000AA5640 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				159F3FFE30B548F100AA5640 /* TodoRowView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		159F401E30B9A39500AA5640 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		159F3FB230B532AB00AA5640 /* ToDoListApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 159F3FD730B532AE00AA5640 /* Build configuration list for PBXNativeTarget "ToDoListApp" */;
+			buildPhases = (
+				159F3FAF30B532AB00AA5640 /* Sources */,
+				159F3FB030B532AB00AA5640 /* Frameworks */,
+				159F3FB130B532AB00AA5640 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ToDoListApp;
+			packageProductDependencies = (
+				159F400930B82CD000AA5640 /* FirebaseAuth */,
+				159F401F30B9A39500AA5640 /* FirebaseFirestore */,
+			);
+			productName = ToDoListApp;
+			productReference = 159F3FB330B532AB00AA5640 /* ToDoListApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		159F3FC230B532AE00AA5640 /* ToDoListAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 159F3FDA30B532AE00AA5640 /* Build configuration list for PBXNativeTarget "ToDoListAppTests" */;
+			buildPhases = (
+				159F3FBF30B532AE00AA5640 /* Sources */,
+				159F3FC030B532AE00AA5640 /* Frameworks */,
+				159F3FC130B532AE00AA5640 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				159F3FC530B532AE00AA5640 /* PBXTargetDependency */,
+			);
+			name = ToDoListAppTests;
+			productName = ToDoListAppTests;
+			productReference = 159F3FC330B532AE00AA5640 /* ToDoListAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		159F3FCC30B532AE00AA5640 /* ToDoListAppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 159F3FDD30B532AE00AA5640 /* Build configuration list for PBXNativeTarget "ToDoListAppUITests" */;
+			buildPhases = (
+				159F3FC930B532AE00AA5640 /* Sources */,
+				159F3FCA30B532AE00AA5640 /* Frameworks */,
+				159F3FCB30B532AE00AA5640 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				159F3FCF30B532AE00AA5640 /* PBXTargetDependency */,
+			);
+			name = ToDoListAppUITests;
+			productName = ToDoListAppUITests;
+			productReference = 159F3FCD30B532AE00AA5640 /* ToDoListAppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		159F3FAB30B532AB00AA5640 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					159F3FB230B532AB00AA5640 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					159F3FC230B532AE00AA5640 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = 159F3FB230B532AB00AA5640;
+					};
+					159F3FCC30B532AE00AA5640 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = 159F3FB230B532AB00AA5640;
+					};
+				};
+			};
+			buildConfigurationList = 159F3FAE30B532AB00AA5640 /* Build configuration list for PBXProject "ToDoListApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 159F3FAA30B532AB00AA5640;
+			packageReferences = (
+				159F400830B82CD000AA5640 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			productRefGroup = 159F3FB430B532AB00AA5640 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				159F3FB230B532AB00AA5640 /* ToDoListApp */,
+				159F3FC230B532AE00AA5640 /* ToDoListAppTests */,
+				159F3FCC30B532AE00AA5640 /* ToDoListAppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		159F3FB130B532AB00AA5640 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				159F3FBE30B532AE00AA5640 /* Preview Assets.xcassets in Resources */,
+				159F3FBB30B532AE00AA5640 /* Assets.xcassets in Resources */,
+				159F401930B99CD800AA5640 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		159F3FC130B532AE00AA5640 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		159F3FCB30B532AE00AA5640 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		159F3FAF30B532AB00AA5640 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				159F3FF830B5442F00AA5640 /* PasswordValidator.swift in Sources */,
+				159F401330B82D9200AA5640 /* FirebaseService.swift in Sources */,
+				159F401B30B9A27700AA5640 /* TodoModel.swift in Sources */,
+				159F3FEF30B53CC900AA5640 /* LoginView.swift in Sources */,
+				159F401130B82D7E00AA5640 /* AuthRepository.swift in Sources */,
+				159F402C30BBCAC700AA5640 /* TodoEditorSheet.swift in Sources */,
+				159F402630BA9E5B00AA5640 /* TodoSort.swift in Sources */,
+				159F3FF130B53CD700AA5640 /* RegisterView.swift in Sources */,
+				159F401D30B9A30200AA5640 /* FirestoreService.swift in Sources */,
+				159F3FFA30B548CC00AA5640 /* Todo.swift in Sources */,
+				159F400C30B82D3500AA5640 /* UserModel.swift in Sources */,
+				159F402230B9BDAC00AA5640 /* TodoRepository.swift in Sources */,
+				159F402430BA9CF200AA5640 /* TodoFilter.swift in Sources */,
+				159F3FB930B532AB00AA5640 /* ContentView.swift in Sources */,
+				159F3FB730B532AB00AA5640 /* ToDoListApp.swift in Sources */,
+				159F3FFF30B548F100AA5640 /* TodoRowView.swift in Sources */,
+				159F400530B7F8C600AA5640 /* EditTodoView.swift in Sources */,
+				159F400E30B82D5E00AA5640 /* AuthViewModel.swift in Sources */,
+				159F402A30BAB4C400AA5640 /* EditProfileView.swift in Sources */,
+				159F3FF430B53CED00AA5640 /* CustomTextField.swift in Sources */,
+				159F400330B7E4CA00AA5640 /* TodoViewModel.swift in Sources */,
+				159F402E30BBCE8000AA5640 /* HomeView.swift in Sources */,
+				159F403030BC049D00AA5640 /* DeadlineSummaryView.swift in Sources */,
+				159F402830BAB06E00AA5640 /* ProfileView.swift in Sources */,
+				159F3FF630B543CB00AA5640 /* EmailValidator.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		159F3FBF30B532AE00AA5640 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				159F3FC830B532AE00AA5640 /* ToDoListAppTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		159F3FC930B532AE00AA5640 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				159F3FD430B532AE00AA5640 /* ToDoListAppUITestsLaunchTests.swift in Sources */,
+				159F3FD230B532AE00AA5640 /* ToDoListAppUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		159F3FC530B532AE00AA5640 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 159F3FB230B532AB00AA5640 /* ToDoListApp */;
+			targetProxy = 159F3FC430B532AE00AA5640 /* PBXContainerItemProxy */;
+		};
+		159F3FCF30B532AE00AA5640 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 159F3FB230B532AB00AA5640 /* ToDoListApp */;
+			targetProxy = 159F3FCE30B532AE00AA5640 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		159F3FD530B532AE00AA5640 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		159F3FD630B532AE00AA5640 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		159F3FD830B532AE00AA5640 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"ToDoListApp/Preview Content\"";
+				DEVELOPMENT_TEAM = DTTDRT3998;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ios.ToDoListApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		159F3FD930B532AE00AA5640 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"ToDoListApp/Preview Content\"";
+				DEVELOPMENT_TEAM = DTTDRT3998;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ios.ToDoListApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		159F3FDB30B532AE00AA5640 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DTTDRT3998;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ios.ToDoListAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ToDoListApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ToDoListApp";
+			};
+			name = Debug;
+		};
+		159F3FDC30B532AE00AA5640 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DTTDRT3998;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ios.ToDoListAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ToDoListApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ToDoListApp";
+			};
+			name = Release;
+		};
+		159F3FDE30B532AE00AA5640 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DTTDRT3998;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ios.ToDoListAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ToDoListApp;
+			};
+			name = Debug;
+		};
+		159F3FDF30B532AE00AA5640 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DTTDRT3998;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ios.ToDoListAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ToDoListApp;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		159F3FAE30B532AB00AA5640 /* Build configuration list for PBXProject "ToDoListApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				159F3FD530B532AE00AA5640 /* Debug */,
+				159F3FD630B532AE00AA5640 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		159F3FD730B532AE00AA5640 /* Build configuration list for PBXNativeTarget "ToDoListApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				159F3FD830B532AE00AA5640 /* Debug */,
+				159F3FD930B532AE00AA5640 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		159F3FDA30B532AE00AA5640 /* Build configuration list for PBXNativeTarget "ToDoListAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				159F3FDB30B532AE00AA5640 /* Debug */,
+				159F3FDC30B532AE00AA5640 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		159F3FDD30B532AE00AA5640 /* Build configuration list for PBXNativeTarget "ToDoListAppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				159F3FDE30B532AE00AA5640 /* Debug */,
+				159F3FDF30B532AE00AA5640 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		159F400830B82CD000AA5640 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.25.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		159F400930B82CD000AA5640 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 159F400830B82CD000AA5640 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		159F401F30B9A39500AA5640 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 159F400830B82CD000AA5640 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 159F3FAB30B532AB00AA5640 /* Project object */;
+}
