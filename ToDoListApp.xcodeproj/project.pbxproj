@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		157C952230BE8DD10064CC05 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 157C952130BE8DD10064CC05 /* HomeView.swift */; };
 		159F3FB730B532AB00AA5640 /* ToDoListApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F3FB630B532AB00AA5640 /* ToDoListApp.swift */; };
 		159F3FB930B532AB00AA5640 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F3FB830B532AB00AA5640 /* ContentView.swift */; };
 		159F3FBB30B532AE00AA5640 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 159F3FBA30B532AE00AA5640 /* Assets.xcassets */; };
@@ -38,7 +39,6 @@
 		159F402830BAB06E00AA5640 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F402730BAB06E00AA5640 /* ProfileView.swift */; };
 		159F402A30BAB4C400AA5640 /* EditProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F402930BAB4C400AA5640 /* EditProfileView.swift */; };
 		159F402C30BBCAC700AA5640 /* TodoEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F402B30BBCAC700AA5640 /* TodoEditorSheet.swift */; };
-		159F402E30BBCE8000AA5640 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F402D30BBCE8000AA5640 /* HomeView.swift */; };
 		159F403030BC049D00AA5640 /* DeadlineSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 159F402F30BC049D00AA5640 /* DeadlineSummaryView.swift */; };
 /* End PBXBuildFile section */
 
@@ -60,6 +60,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		157C952130BE8DD10064CC05 /* HomeView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = HomeView.swift; path = ../../../../../../Downloads/HomeView.swift; sourceTree = "<group>"; };
 		159F3FB330B532AB00AA5640 /* ToDoListApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ToDoListApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		159F3FB630B532AB00AA5640 /* ToDoListApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToDoListApp.swift; sourceTree = "<group>"; };
 		159F3FB830B532AB00AA5640 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -92,7 +93,6 @@
 		159F402730BAB06E00AA5640 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
 		159F402930BAB4C400AA5640 /* EditProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProfileView.swift; sourceTree = "<group>"; };
 		159F402B30BBCAC700AA5640 /* TodoEditorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoEditorSheet.swift; sourceTree = "<group>"; };
-		159F402D30BBCE8000AA5640 /* HomeView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = HomeView.swift; path = ../../../../../../Downloads/HomeView.swift; sourceTree = "<group>"; };
 		159F402F30BC049D00AA5640 /* DeadlineSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeadlineSummaryView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -126,9 +126,6 @@
 		159F3FAA30B532AB00AA5640 = {
 			isa = PBXGroup;
 			children = (
-				159F402F30BC049D00AA5640 /* DeadlineSummaryView.swift */,
-				159F402B30BBCAC700AA5640 /* TodoEditorSheet.swift */,
-				159F402130B9BDAC00AA5640 /* TodoRepository.swift */,
 				159F401830B99CD800AA5640 /* GoogleService-Info.plist */,
 				159F3FED30B53A8200AA5640 /* Resources */,
 				159F3FEA30B53A6900AA5640 /* Core */,
@@ -160,7 +157,6 @@
 			isa = PBXGroup;
 			children = (
 				159F3FB830B532AB00AA5640 /* ContentView.swift */,
-				159F3FB630B532AB00AA5640 /* ToDoListApp.swift */,
 				159F3FBA30B532AE00AA5640 /* Assets.xcassets */,
 				159F3FBC30B532AE00AA5640 /* Preview Content */,
 			);
@@ -195,6 +191,7 @@
 		159F3FE030B539FD00AA5640 /* App */ = {
 			isa = PBXGroup;
 			children = (
+				159F3FB630B532AB00AA5640 /* ToDoListApp.swift */,
 			);
 			path = App;
 			sourceTree = "<group>";
@@ -235,7 +232,7 @@
 		159F3FE430B53A4300AA5640 /* Home */ = {
 			isa = PBXGroup;
 			children = (
-				159F402D30BBCE8000AA5640 /* HomeView.swift */,
+				157C952130BE8DD10064CC05 /* HomeView.swift */,
 				159F3FFD30B548E000AA5640 /* Components */,
 			);
 			path = Home;
@@ -244,6 +241,8 @@
 		159F3FE530B53A4700AA5640 /* Todo */ = {
 			isa = PBXGroup;
 			children = (
+				159F402B30BBCAC700AA5640 /* TodoEditorSheet.swift */,
+				159F402130B9BDAC00AA5640 /* TodoRepository.swift */,
 				159F400430B7F8C600AA5640 /* EditTodoView.swift */,
 			);
 			path = Todo;
@@ -253,6 +252,7 @@
 			isa = PBXGroup;
 			children = (
 				159F402730BAB06E00AA5640 /* ProfileView.swift */,
+				159F402F30BC049D00AA5640 /* DeadlineSummaryView.swift */,
 				159F402930BAB4C400AA5640 /* EditProfileView.swift */,
 			);
 			path = Profile;
@@ -491,6 +491,7 @@
 				159F402230B9BDAC00AA5640 /* TodoRepository.swift in Sources */,
 				159F402430BA9CF200AA5640 /* TodoFilter.swift in Sources */,
 				159F3FB930B532AB00AA5640 /* ContentView.swift in Sources */,
+				157C952230BE8DD10064CC05 /* HomeView.swift in Sources */,
 				159F3FB730B532AB00AA5640 /* ToDoListApp.swift in Sources */,
 				159F3FFF30B548F100AA5640 /* TodoRowView.swift in Sources */,
 				159F400530B7F8C600AA5640 /* EditTodoView.swift in Sources */,
@@ -498,7 +499,6 @@
 				159F402A30BAB4C400AA5640 /* EditProfileView.swift in Sources */,
 				159F3FF430B53CED00AA5640 /* CustomTextField.swift in Sources */,
 				159F400330B7E4CA00AA5640 /* TodoViewModel.swift in Sources */,
-				159F402E30BBCE8000AA5640 /* HomeView.swift in Sources */,
 				159F403030BC049D00AA5640 /* DeadlineSummaryView.swift in Sources */,
 				159F402830BAB06E00AA5640 /* ProfileView.swift in Sources */,
 				159F3FF630B543CB00AA5640 /* EmailValidator.swift in Sources */,
